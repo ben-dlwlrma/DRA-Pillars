@@ -1,0 +1,10 @@
+.git
+data
+runs
+pilot_runs
+generated
+checkpoints
+**/__pycache__
+**/*.pdparams
+**/*.pdopt
+raw_kitti

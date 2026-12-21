@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Please cite the published article if you use this code or these results."
+title: "DRA-Pillars: a controlled study of density- and range-motivated design choices for pillar-based LiDAR 3D detection"
+authors:
+  - family-names: Sun
+    given-names: Jing
+  - family-names: Lin
+    given-names: Jianan
+preferred-citation:
+  type: article
+  title: "DRA-Pillars: a controlled study of density- and range-motivated design choices for pillar-based LiDAR 3D detection"
+  authors:
+    - family-names: Sun
+      given-names: Jing
+    - family-names: Lin
+      given-names: Jianan
+  journal: Journal of Electronic Imaging
+  year: 2026
+  volume: '35'
+  issue: '6'
+  start: '063007'
+  doi: 10.1117/1.JEI.35.6.063007
+  date-published: 2026-11-13

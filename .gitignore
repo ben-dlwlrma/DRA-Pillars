@@ -1,0 +1,20 @@
+/data/
+/runs/
+/pilot_runs/
+/generated/
+/checkpoints/
+__pycache__/
+*.py[cod]
+*.pdparams
+*.pdopt
+*.pkl
+*.log
+.env
+.env.*
+/raw_kitti/
+!/src/paddle3d/datasets/
+!/src/paddle3d/datasets/**
+
+# These exceptions retain library source despite common global dataset rules.
+/src/paddle3d/datasets/**/__pycache__/
+/src/paddle3d/datasets/**/*.pyc

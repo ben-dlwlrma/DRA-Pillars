@@ -1,0 +1,19 @@
+{
+  "metric": "Car_3d_AP_R40",
+  "threshold": 0.05,
+  "checkpoint_policy": "fixed_final_iteration",
+  "final_iteration": 299200,
+  "class_name": "Car",
+  "metric_type": "3d",
+  "recall_type": "R40",
+  "iou_threshold": 0.7,
+  "nms_score_threshold": 0.05,
+  "nms_pre_max_size": 1000,
+  "nms_post_max_size": 300,
+  "nms_iou_threshold": 0.5,
+  "evaluation_batch_size": 2,
+  "evaluation_num_workers": 2,
+  "checkpoint_path": "/run/checkpoints/iter_299200/model.pdparams",
+  "checkpoint_selection": "explicit_final_iteration_only",
+  "threshold_sweeps": false
+}
